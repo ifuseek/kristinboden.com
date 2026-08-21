@@ -57,14 +57,14 @@
 
 ---
 
-## 5. "AI & I" — Building an AI Automation Pipeline (2025)
+## 5. "AI & I" — Building AI-Enabled Operational Systems (2025)
 *(TB)oden / digital*
 
-**Situation.** Running a direct-to-consumer e-commerce operation with high-volume product-photo processing that was manual, slow, and inconsistent.
+**Situation.** Running a direct-to-consumer e-commerce business and a short-term rental with repetitive, high-volume operational workflows that were manual, slow, and inconsistent.
 
-**Action.** Designed and built an AI-driven automation pipeline using **Mac Shortcuts + Hazel + AI image tagging** that classifies SKU-keyed product photos by view type (hero / macro / scale / in-hand / flat-lay) and routes them automatically — no manual handling.
+**Action.** Designed and built her own AI-enabled operational systems — in **Notion and Airtable, plus custom apps she coded** — that automate the repetitive work (product-content and listing workflows, guest communication, data routing) with AI woven throughout, so tasks that used to be manual now run themselves.
 
-**Outcome.** Hands-off, consistent product-content operations, and a working proof point: she **builds the AI automation she would advise others to adopt** — exactly the credibility AI-enablement leadership requires.
+**Outcome.** Hands-off, consistent operations, and a working proof point: she **builds the AI-enabled systems she would advise others to adopt** — exactly the credibility AI-enablement leadership requires.
 
 ---
 
