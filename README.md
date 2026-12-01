@@ -34,4 +34,18 @@ Prefer to just *ask*? Point your AI assistant at `https://kristinboden.com/llms.
 
 ## 🛠️ Maintenance
 
-Static site served by GitHub Pages from `main` (root). To update: edit the files and commit — Pages redeploys automatically. The canonical URL (`kristinboden.com`) never changes, so the dossier link stays stable on résumés, LinkedIn, and email signatures.
+Static site deployed to GitHub Pages by the **CI/CD** workflow (`.github/workflows/ci-cd.yml`), under Tech Team Delivery Standard STD-01. The canonical URL (`kristinboden.com`) never changes, so the dossier link stays stable on résumés, LinkedIn, and email signatures.
+
+**How a change ships**
+
+1. Branch from `main` (for example `content/AIA-123-update-headline`) and edit the files.
+2. Run `npm ci && npm test` locally (optional; CI runs it anyway).
+3. Open a pull request. CI must pass: internal links, `llms.txt` and Markdown self-references, `resume.json` against the JSON Resume schema, HTML validity, and a clean build. External links are reported but do not block.
+4. Merge. CI builds `_site/` (files copied verbatim, no Jekyll, so `.md`, `.txt` and `.json` reach agents exactly as written), deploys to Pages, then runs a live smoke test against https://kristinboden.com.
+5. A weekly run (Mondays) re-checks external links and the live site.
+
+| Command | What it does |
+|---|---|
+| `npm test` | Site tests and HTML validation (no network) |
+| `npm run build` | Builds `_site/` for Pages |
+| `npm run smoke` | Checks the live site matches the repo |
