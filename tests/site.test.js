@@ -38,7 +38,11 @@ function localTarget(link, fromFile) {
 }
 
 function htmlLinks(file) {
-  return [...read(file).matchAll(/\b(?:href|src)\s*=\s*"([^"]+)"/gi)].map((m) => m[1]);
+  const html = read(file);
+  const attrs = [...html.matchAll(/\b(?:href|src)\s*=\s*"([^"]+)"/gi)].map((m) => m[1]);
+  // Self-referencing URLs in meta tags and structured data (og:image, canonical, JSON-LD).
+  const selfRefs = [...html.matchAll(/https?:\/\/(?:www\.)?kristinboden\.com\/[^\s"'<>)]*/gi)].map((m) => m[0]);
+  return [...attrs, ...selfRefs];
 }
 
 function textLinks(file) {

@@ -6,7 +6,7 @@
     "email": "kristin@kristinboden.com",
     "phone": "971-570-7109",
     "url": "https://kristinboden.com",
-    "summary": "Digital leader who pairs hands-on AI and automation work with 25+ years of driving technology adoption across large, change-resistant organizations. Sole technical architect of nike.com (1997) and its first e-commerce platform; led a 13-year enterprise digital transformation reaching 25,000+ users and 375+ web properties; today builds AI workflow automations and operates a DTC e-commerce business. Specializes in AI enablement and adoption, change management, train-the-trainer/champion programs, and translating complex technology into decisions non-technical leaders can act on. Open to remote roles (incl. higher education); based in the Portland, OR metro; not relocating.",
+    "summary": "Digital leader who pairs hands-on AI and automation work with 25+ years of driving technology adoption across large, change-resistant organizations. Nike's first webmaster and technical architect of nike.com (1997) and its first e-commerce platform; led a 13-year enterprise digital transformation reaching 25,000+ users and 375+ web properties; today builds AI workflow automations and operates a DTC e-commerce business. Specializes in AI enablement and adoption, change management, train-the-trainer/champion programs, and translating complex technology into decisions non-technical leaders can act on. Open to remote-first roles (incl. higher education) with regular travel to a hub office, such as one week a month; based in the Portland, OR metro; not relocating.",
     "location": {
       "city": "West Linn",
       "region": "Oregon",
@@ -21,12 +21,12 @@
   "work": [
     {
       "name": "(TB)oden / digital",
-      "position": "Founder & Principal — AI Enablement, Automation & Digital Operations",
+      "position": "Founder & Principal, AI Enablement, Automation & Digital Operations",
       "url": "https://tboden.com",
       "startDate": "2021-04",
       "summary": "Independent practice spanning AI enablement/adoption advisory, workflow automation, program management, QA strategy, and fractional digital leadership.",
       "highlights": [
-        "Designed and deployed AI-powered operational automations end to end, including a SKU-keyed product-content pipeline (Mac Shortcuts + Hazel + AI image tagging) that classifies and routes assets automatically.",
+        "Designed and deployed AI-powered operational automations end to end, built in Notion, Airtable and custom apps she codes, including a SKU-keyed product-content workflow with AI image tagging that classifies and routes assets automatically.",
         "Operate a DTC resale e-commerce business sourcing-to-ledger: auction sourcing, product taxonomy, multi-channel listing, order management, and full chart-of-accounts in Zoho.",
         "Advise on AI tool selection, workflow redesign, enablement, and change management; maintain hands-on ML fluency via Colab (summarization, tokenizers, generative models).",
         "Serve as fractional / interim digital leader for organizations needing senior digital and AI-adoption leadership without a full-time hire."
@@ -39,7 +39,7 @@
       "endDate": "2023-06",
       "summary": "Led the 'Next Steps' student-onboarding platform implementation end to end.",
       "highlights": [
-        "Delivered in 5 months — roughly 3 months ahead of schedule and under budget.",
+        "Delivered in 5 months, roughly 3 months ahead of schedule and under budget.",
         "Owned full lifecycle: RFP, vendor selection, data integration, rollout.",
         "Unified disparate data sources into a single Airtable source of truth for 40+ stakeholders."
       ]
@@ -73,7 +73,7 @@
     },
     {
       "name": "k+c digital",
-      "position": "Principal — Program Management, QA Consulting & Agile Coaching",
+      "position": "Principal, Program Management, QA Consulting & Agile Coaching",
       "startDate": "2002-11",
       "endDate": "2013-12",
       "summary": "Independent digital consultancy serving brand and agency clients including Benefit Cosmetics, Method, PopArt, and Volantis.",
@@ -87,11 +87,11 @@
       "position": "Technical Webmaster/Architect, nike.com → Director, Consumer Direct Digital IT",
       "startDate": "1997-03",
       "endDate": "2004-12",
-      "summary": "Sole technical architect on the founding team that launched nike.com; later led the global rollout of NIKEiD.",
+      "summary": "Hired as Nike's first webmaster; sole technical architect on the founding team that launched nike.com; later led the global rollout of NIKEiD.",
       "highlights": [
         "Built nike.com from the ground up and stood up Nike's first complete e-commerce infrastructure (logistics, call center, CRM, payments, returns, content management) in under 8 weeks.",
         "Architected for 99.9%+ uptime through massive traffic spikes; selected the (pre-IPO Akamai) CDN still in use across the nike.com ecosystem decades later.",
-        "Delivered global brand experiences: 'World Body' (Sydney 2000 Olympics — 14 locations, 8 languages), Radio Free Sydney, FZT nikefootball MMO, Nike Golf/Running, Brand Jordan.",
+        "Delivered global brand experiences: 'World Body' (Sydney 2000 Olympics, 14 locations, 8 languages), Radio Free Sydney, FZT nikefootball MMO, Nike Golf/Running, Brand Jordan.",
         "As Director, led the global NIKEiD direct-to-consumer customization rollout and a center of excellence for Nike Retail back-end and POS systems (Nike Maxim award).",
         "Drove organizational change by merging creative and technical teams and introducing agile methods, improving delivery timelines 60%+."
       ]
@@ -126,7 +126,7 @@
       "startDate": "2021-01",
       "summary": "Short-term-rental business with full P&L, operations, and values-led, award-winning hospitality.",
       "highlights": [
-        "Earned Airbnb SuperHost status every year since launch, plus Guest Favorite — 4.93/5 rating, 100% response rate, peak occupancy — with dynamic pricing and multi-OTA channel management.",
+        "Earned Airbnb SuperHost status every year since launch, plus Guest Favorite (4.93/5 rating, 100% response rate, peak occupancy), with dynamic pricing and multi-OTA channel management.",
         "Earned LGBTQ+-inclusive (Booking.com Travel Proud) and sustainability certifications across Booking.com and VRBO; extensive collection of strong guest testimonials (riverfront-cottage.com/reviews).",
         "Proof of operator skills that transfer to digital leadership: customer-experience focus, operational consistency, and measurable, repeatable quality."
       ]
@@ -143,7 +143,7 @@
   ],
   "certificates": [
     { "name": "Certified Scrum Product Owner (CSPO)", "issuer": "Scrum Alliance" },
-    { "name": "PMI-ACP (Agile Certified Practitioner) — in progress", "issuer": "Project Management Institute" },
+    { "name": "PMI-ACP (Agile Certified Practitioner), in progress", "issuer": "Project Management Institute" },
     { "name": "Prompt Engineering: How to Talk to the AIs", "issuer": "LinkedIn Learning" },
     { "name": "No-Code AI: Building Your First Model", "issuer": "LinkedIn Learning" },
     { "name": "Foundational Math for Machine Learning", "issuer": "Self-directed / LinkedIn Learning" },
@@ -159,12 +159,12 @@
     { "name": "nike.com launch & first e-commerce platform", "description": "Sole technical architect; built the site and Nike's first e-commerce infrastructure in under 8 weeks (1997).", "keywords": ["e-commerce", "architecture", "CDN"] },
     { "name": "NIKEiD global rollout", "description": "Led the global direct-to-consumer customization platform rollout (Nike Maxim award).", "keywords": ["DTC", "global rollout"] },
     { "name": "PSU enterprise web rebuild", "description": "Ground-up rebuild of a 375+ site Drupal multisite; $1M+ saved; 1,500+ users/yr trained.", "keywords": ["digital transformation", "accessibility", "adoption"] },
-    { "name": "AI & I — product-content automation", "description": "AI image-tagging + Mac Shortcuts + Hazel pipeline that classifies and routes SKU-keyed product photos automatically (2025).", "keywords": ["AI automation", "workflow"] },
-    { "name": "Goodwill Hunting — DTC resale e-commerce", "description": "End-to-end DTC resale operation: sourcing, taxonomy, multi-channel listing, Zoho accounting (2026).", "keywords": ["e-commerce", "operations"] }
+    { "name": "AI & I, product-content automation", "description": "AI image tagging in a Notion, Airtable and custom-app workflow that classifies and routes SKU-keyed product photos automatically (2025).", "keywords": ["AI automation", "workflow"] },
+    { "name": "Goodwill Hunting, DTC resale e-commerce", "description": "End-to-end DTC resale operation: sourcing, taxonomy, multi-channel listing, Zoho accounting (2026).", "keywords": ["e-commerce", "operations"] }
   ],
   "awards": [
-    { "title": "Nike Maxim Award", "awarder": "Nike", "summary": "NIKEiD team — collaborative success and technical innovation." },
-    { "title": "Acquia Engage Awards Finalist — Higher Education (Leader of the Pack)", "awarder": "Acquia", "summary": "For the Portland State University website redesign and Drupal 8 migration (as PSU Director of Web Communications)." },
+    { "title": "Nike Maxim Award", "awarder": "Nike", "summary": "NIKEiD team: collaborative success and technical innovation." },
+    { "title": "Acquia Engage Awards Finalist, Higher Education (Leader of the Pack)", "awarder": "Acquia", "summary": "For the Portland State University website redesign and Drupal 8 migration (as PSU Director of Web Communications)." },
     { "title": "Academic Technologies, Emeritus", "awarder": "Lewis & Clark College" }
   ],
   "meta": {

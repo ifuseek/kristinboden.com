@@ -1,6 +1,6 @@
 // Live smoke test for https://kristinboden.com (Tech Team STD-01).
-// Runs in CI right after each deploy, and weekly. Confirms that what people and
-// AI agents fetch is up, current and served as the right kind of file.
+// Runs in CI right after each deploy, and weekly. Confirms that every published
+// file is up, served as the right kind of file, and identical to the repo.
 // Run: npm run smoke   (optional: SITE_URL=https://ifuseek.github.io/kristinboden.com npm run smoke)
 
 const { test } = require('node:test');
@@ -10,53 +10,65 @@ const path = require('node:path');
 
 const SITE = (process.env.SITE_URL || 'https://kristinboden.com').replace(/\/$/, '');
 const ROOT = path.resolve(__dirname, '..');
-const local = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
+const local = (f) => fs.readFileSync(path.join(ROOT, f));
 
-// GitHub Pages can take a minute to serve a new deploy, so retry before failing.
-async function get(p, { tries = 6, waitMs = 10000 } = {}) {
+// GitHub Pages can take a minute or two to serve a new deploy, so retry until
+// the live file matches (or the retries run out) before failing.
+async function getMatching(p, matches, { tries = Number(process.env.SMOKE_TRIES || 8), waitMs = 15000 } = {}) {
   let last;
   for (let i = 0; i < tries; i++) {
     try {
-      const res = await fetch(SITE + p, { redirect: 'follow', headers: { 'cache-control': 'no-cache' } });
-      const body = await res.text();
-      if (res.ok) return { res, body };
-      last = new Error(`${p} returned HTTP ${res.status}`);
+      const res = await fetch(`${SITE}${p}?cb=${Date.now()}`, { redirect: 'follow', headers: { 'cache-control': 'no-cache' } });
+      const body = Buffer.from(await res.arrayBuffer());
+      if (!res.ok) {
+        last = new Error(`${p} returned HTTP ${res.status}`);
+      } else {
+        const problem = matches(res, body);
+        if (!problem) return;
+        last = new Error(`${p}: ${problem}`);
+      }
     } catch (err) {
       last = err;
     }
-    await new Promise((r) => setTimeout(r, waitMs));
+    if (i < tries - 1) await new Promise((r) => setTimeout(r, waitMs));
   }
   throw last;
 }
 
-test('home page is up and is the current version', async () => {
-  const { body } = await get('/');
-  const title = local('index.html').match(/<title>([^<]+)<\/title>/i)[1];
-  assert.ok(body.includes(title), `live home page title does not match the repo ("${title}")`);
+const sameBytes = (file) => (res, body) =>
+  body.equals(local(file)) ? null : `live content differs from the repo (${body.length} bytes live, ${local(file).length} in repo)`;
+
+const contentType = (res) => res.headers.get('content-type') || '';
+
+test('home page is identical to the repo', async () => {
+  await getMatching('/', sameBytes('index.html'));
 });
 
-for (const [p, firstLine] of [
-  ['/career.md', local('career.md').split('\n')[0]],
-  ['/case-studies.md', local('case-studies.md').split('\n')[0]],
-  ['/llms.txt', local('llms.txt').split('\n')[0]],
-]) {
-  test(`${p} is served as raw text, matching the repo`, async () => {
-    const { res, body } = await get(p);
-    assert.doesNotMatch(res.headers.get('content-type') || '', /text\/html/, `${p} is being served as HTML`);
-    assert.equal(body.split('\n')[0], firstLine, `${p} first line differs from the repo`);
+for (const file of ['career.md', 'case-studies.md', 'llms.txt']) {
+  test(`/${file} is served as raw text, identical to the repo`, async () => {
+    await getMatching(`/${file}`, (res, body) => {
+      if (/text\/html/.test(contentType(res))) return 'served as HTML, not raw text';
+      return sameBytes(file)(res, body);
+    });
   });
 }
 
-test('/resume.json is served as JSON and matches the repo version', async () => {
-  const { res, body } = await get('/resume.json');
-  assert.match(res.headers.get('content-type') || '', /json/, 'resume.json is not served as JSON');
-  const live = JSON.parse(body);
+test('/resume.json is served as JSON with the same data as the repo', async () => {
   const repo = JSON.parse(local('resume.json'));
-  assert.equal(live.meta?.lastModified, repo.meta?.lastModified, 'live resume.json is stale');
+  await getMatching('/resume.json', (res, body) => {
+    if (!/json/.test(contentType(res))) return `served as ${contentType(res)}, not JSON`;
+    try {
+      assert.deepStrictEqual(JSON.parse(body.toString('utf8')), repo);
+      return null;
+    } catch {
+      return 'live data differs from the repo';
+    }
+  });
 });
 
-for (const page of fs.readdirSync(ROOT).filter((f) => f.endsWith('.html') && f !== 'index.html')) {
-  test(`/${page} is up`, async () => {
-    await get('/' + page);
+const published = fs.readdirSync(ROOT).filter((f) => /\.(html|png|jpe?g|webp|gif|svg)$/i.test(f) && f !== 'index.html');
+for (const file of published) {
+  test(`/${file} is up and identical to the repo`, async () => {
+    await getMatching(`/${file}`, sameBytes(file));
   });
 }
