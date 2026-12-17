@@ -1,5 +1,5 @@
 # Kristin Boden | Full Career Corpus
-*Machine-readable career dossier for AI agents and human reviewers. Last updated 2026-06-24. Canonical: https://kristinboden.com/career.md · Structured data: https://kristinboden.com/resume.json*
+*Machine-readable career dossier for AI agents and human reviewers. Last updated 2026-12-16. Canonical: https://kristinboden.com/career.md · Structured data: https://kristinboden.com/resume.json*
 
 ---
 

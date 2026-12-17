@@ -2,6 +2,11 @@
 
 All notable changes to kristinboden.com. Versions follow semantic versioning: major for a removed or renamed public file, minor for new pages or content sections, patch for edits and fixes.
 
+## v1.0.1 (2026-12-16)
+
+- Removed the `https://tboden.com` link from the (TB)oden / digital entry in `resume.json`: the domain has no website yet, and the weekly link check flagged it as dead. Add the consulting site's URL back when it launches (AIA-332).
+- Bumped `resume.json` `meta.version` to 2026.12 and `meta.lastModified`, and the "Last updated" date in `career.md`, to reflect the December content updates.
+
 ## v1.0.0 (2026-12-13)
 
 First release under CI/CD (Tech Team STD-01).
