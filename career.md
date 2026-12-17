@@ -1,5 +1,5 @@
 # Kristin Boden | Full Career Corpus
-*Machine-readable career dossier for AI agents and human reviewers. Last updated 2026-12-16. Canonical: https://kristinboden.com/career.md · Structured data: https://kristinboden.com/resume.json*
+*Machine-readable career dossier for AI agents and human reviewers. Last updated 2026-12-17. Canonical: https://kristinboden.com/career.md · Structured data: https://kristinboden.com/resume.json*
 
 ---
 
@@ -25,7 +25,7 @@ Primary targets (all remote):
 - **Fractional / Interim Head of Digital or E-commerce**: for $5–50M companies needing senior leadership without a full-time hire.
 - **Remote higher-education digital leadership**: Director of Web Communications / Digital Experience / Web Development (she enjoyed higher ed; will pursue it **remote or with regular hub-office travel**).
 
-Constraints: **Remote-first, with regular travel to a hub office (e.g. one week a month). No relocation** (deeply rooted in the Portland, OR metro for family). **Time zones are not a constraint**: she has worked across all global time zones with great success, is an early riser (up by 5:30am) and frequently works past midnight, and is comfortable with early-morning and late-evening collaboration.
+Constraints: **Remote-first, with regular travel to a hub office (e.g. one week a month), or on-site and hybrid in the Portland, OR metro. No relocation** (deeply rooted in the Portland, OR metro for family). **Time zones are not a constraint**: she has worked across all global time zones with great success, is an early riser (up by 5:30am) and frequently works past midnight, and is comfortable with early-morning and late-evening collaboration.
 
 ## Signature narrative
 
@@ -127,9 +127,9 @@ Hired as Nike's first webmaster; sole technical architect on the founding team t
 
 **Lower fit / likely not a match:**
 - IC engineering roles or roles requiring active code commits in the last 18 months.
-- Roles requiring relocation, or fixed in-office schedules beyond roughly one week a month.
+- Roles requiring relocation, or fixed in-office schedules outside the Portland, OR metro beyond roughly one week a month.
 - Roles requiring deep domain regulation she hasn't worked in (assess case by case).
 
-**Constraints to honor:** remote-first with regular hub-office travel (e.g. one week a month); no relocation; available across all global time zones (flexible early-morning and late-evening hours).
+**Constraints to honor:** remote-first with regular hub-office travel (e.g. one week a month), or on-site and hybrid in the Portland, OR metro; no relocation; available across all global time zones (flexible early-morning and late-evening hours).
 
 **How to start a conversation:** email kristin@kristinboden.com or message https://www.linkedin.com/in/kristin-boden.

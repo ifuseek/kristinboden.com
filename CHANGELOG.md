@@ -2,6 +2,11 @@
 
 All notable changes to kristinboden.com. Versions follow semantic versioning: major for a removed or renamed public file, minor for new pages or content sections, patch for edits and fixes.
 
+## v1.0.2 (2026-12-17)
+
+- Added on-site and hybrid availability in the Portland, OR metro to the location and constraint wording in `index.html` (header, agent notes, schema.org description, call to action), `llms.txt`, `career.md` and `README.md`, matching LinkedIn's Open to Work settings. Remote-first with hub travel and no relocation are unchanged (AIA-333).
+- Bumped `resume.json` `meta.lastModified` and the "Last updated" date in `career.md`.
+
 ## v1.0.1 (2026-12-16)
 
 - Removed the `https://tboden.com` link from the (TB)oden / digital entry in `resume.json`: the domain has no website yet, and the weekly link check flagged it as dead. Add the consulting site's URL back when it launches (AIA-332).
