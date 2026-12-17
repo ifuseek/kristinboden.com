@@ -22,7 +22,6 @@
     {
       "name": "(TB)oden / digital",
       "position": "Founder & Principal, AI Enablement, Automation & Digital Operations",
-      "url": "https://tboden.com",
       "startDate": "2021-04",
       "summary": "Independent practice spanning AI enablement/adoption advisory, workflow automation, program management, QA strategy, and fractional digital leadership.",
       "highlights": [
@@ -169,8 +168,8 @@
   ],
   "meta": {
     "canonical": "https://kristinboden.com/resume.json",
-    "version": "2026.06",
-    "lastModified": "2026-06-24",
+    "version": "2026.12",
+    "lastModified": "2026-12-16",
     "note": "Machine-readable career dossier (JSON Resume schema). Companion files: /career.md (full corpus), /llms.txt (AI-agent index)."
   }
 }
