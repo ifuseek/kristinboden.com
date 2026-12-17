@@ -169,7 +169,7 @@
   "meta": {
     "canonical": "https://kristinboden.com/resume.json",
     "version": "2026.12",
-    "lastModified": "2026-12-16",
+    "lastModified": "2026-12-17",
     "note": "Machine-readable career dossier (JSON Resume schema). Companion files: /career.md (full corpus), /llms.txt (AI-agent index)."
   }
 }
