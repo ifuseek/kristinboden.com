@@ -1,0 +1,87 @@
+# kristinboden.com CI/CD (Tech Team STD-01)
+#
+#   Pull request   -> test + build + external link report. Must pass before merge.
+#   Push to main   -> test + build, then deploy to GitHub Pages, then live smoke test.
+#   Weekly (Mon)   -> test + external links + live smoke test, to catch link rot and drift.
+#   Run workflow   -> same as a push to main (manual redeploy from the Actions tab).
+#
+# One-time setting: Settings > Pages > Build and deployment > Source = "GitHub Actions".
+# Back-out: set Source back to "Deploy from a branch" (main, / root) and revert this PR.
+
+name: CI/CD
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 15 * * 1'   # Mondays 7:23 AM Pacific (standard time)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    name: Test and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Site tests (links, llms.txt, JSON Resume schema, HTML validity)
+        run: npm test
+      - name: Build _site (verbatim copy, no Jekyll)
+        run: npm run build
+      - name: Upload Pages artifact
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  links:
+    name: External links
+    runs-on: ubuntu-latest
+    # Outside sites go down on their own schedule: report on PRs and pushes, fail only on the weekly run.
+    continue-on-error: ${{ github.event_name != 'schedule' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-retries 3 --accept 200,206,429 '*.html' '*.md' 'llms.txt' 'resume.json'
+          fail: true
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: test
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  smoke:
+    name: Live smoke test
+    needs: [test, deploy]
+    if: ${{ !cancelled() && needs.test.result == 'success' && (needs.deploy.result == 'success' || github.event_name == 'schedule') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check https://kristinboden.com serves the current files
+        run: npm run smoke
