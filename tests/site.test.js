@@ -85,6 +85,18 @@ test('every page has a title, meta description and lang', () => {
   }
 });
 
+test('career story keeps its chapter anchors and stays linked', () => {
+  // LinkedIn posts and cover letters link to these sections, so renaming one breaks them.
+  const html = read('career-story.html');
+  for (const id of ['lewis-clark', 'nwrel', 'nike', 'portland-state', 'ai-today']) {
+    assert.ok(html.includes(`id="${id}"`), `career-story.html: missing section #${id}`);
+    assert.ok(html.includes(`href="#${id}"`), `career-story.html: chapter menu does not link to #${id}`);
+  }
+  for (const f of ['index.html', 'llms.txt', 'career.md']) {
+    assert.ok(read(f).includes('career-story.html'), `${f}: does not link to the career story`);
+  }
+});
+
 test('internal links in HTML pages resolve to files in the site', () => {
   const broken = [];
   for (const f of HTML_PAGES) {

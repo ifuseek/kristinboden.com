@@ -2,6 +2,11 @@
 
 All notable changes to kristinboden.com. Versions follow semantic versioning: major for a removed or renamed public file, minor for new pages or content sections, patch for edits and fixes.
 
+## v1.1.0 (2026-12-28)
+
+- Added `career-story.html`, the full first-person career story (Lewis & Clark, NWREL, Nike, Portland State, AI today), with a linkable section for each chapter. Linked from `index.html`, `llms.txt` and `career.md` (AIA-348).
+- Corrected `origins.html`: the timeline now shows Lewis & Clark for 1991 to 1994 and the NWREL gopher from 1994, and the header says "one of the first" educational gophers, matching the page text.
+
 ## v1.0.3 (2026-12-28)
 
 - Added openness to a weekly commute for the right role to the location and constraint wording. Remote-first and no relocation are unchanged (AIA-346).
