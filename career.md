@@ -29,6 +29,8 @@ Constraints: **Remote-first, with regular travel to a hub office (e.g. one week 
 
 ## Signature narrative
 
+Full first-person story, with a section for each chapter: https://kristinboden.com/career-story.html
+
 "I'm a digital operator who spent the last few years building rather than interviewing: running my own e-commerce business, deploying AI workflows in my own operations, and getting hands-on with modern ML. I have a 30-year pattern of adopting each new technology wave first, then leading large organizations to adopt it too. I'm coming back to lead a team because I've now built and tested everything I'd ask others to do."
 
 ---
