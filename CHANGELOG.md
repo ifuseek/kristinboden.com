@@ -2,6 +2,14 @@
 
 All notable changes to kristinboden.com. Versions follow semantic versioning: major for a removed or renamed public file, minor for new pages or content sections, patch for edits and fixes.
 
+## v1.0.3 (2026-12-28)
+
+- Added openness to a weekly commute for the right role to the location and constraint wording. Remote-first and no relocation are unchanged (AIA-346).
+- Portland State: replaced "375+" properties with the documented figure, 340 sites consolidated to 216, matching the published case study.
+- Nike: removed "sole" and credited the core team of twelve for the e-commerce launch; corrected the e-commerce dates, with the first sale in February 1999.
+- CSPO: labelled as earned and now expired in the certification lists, and removed from the skills and fit lists.
+- Bumped `resume.json` `meta.lastModified` and the "Last updated" date in `career.md`.
+
 ## v1.0.2 (2026-12-17)
 
 - Added on-site and hybrid availability in the Portland, OR metro to the location and constraint wording in `index.html` (header, agent notes, schema.org description, call to action), `llms.txt`, `career.md` and `README.md`, matching LinkedIn's Open to Work settings. Remote-first with hub travel and no relocation are unchanged (AIA-333).

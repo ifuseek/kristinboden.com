@@ -6,7 +6,7 @@
     "email": "kristin@kristinboden.com",
     "phone": "971-570-7109",
     "url": "https://kristinboden.com",
-    "summary": "Web strategy and digital experience leader who pairs hands-on AI and automation work with 25+ years of driving technology adoption across large, change-resistant organizations. Nike's first webmaster and technical architect of nike.com (1997) and its first e-commerce platform; led a 13-year enterprise digital transformation reaching 25,000+ users and 375+ web properties; today builds AI workflow automations and operates a DTC e-commerce business. Specializes in AI enablement and adoption, change management, train-the-trainer/champion programs, and translating complex technology into decisions non-technical leaders can act on. Open to remote-first roles (incl. higher education) with regular travel to a hub office, such as one week a month; based in the Portland, OR metro; not relocating.",
+    "summary": "Web strategy and digital experience leader who pairs hands-on AI and automation work with 25+ years of driving technology adoption across large, change-resistant organizations. Nike's first webmaster and technical architect of nike.com (1997) and its first e-commerce platform; led a 13-year enterprise digital transformation reaching 25,000+ users and 340 websites; today builds AI workflow automations and operates a DTC e-commerce business. Specializes in AI enablement and adoption, change management, train-the-trainer/champion programs, and translating complex technology into decisions non-technical leaders can act on. Open to remote-first roles (incl. higher education) with regular travel to a hub office, such as one week a month, or a weekly commute for the right role; based in the Portland, OR metro; not relocating.",
     "location": {
       "city": "West Linn",
       "region": "Oregon",
@@ -60,7 +60,7 @@
       "position": "Director, Web Communications (Enablement & Enterprise Digital Transformation)",
       "startDate": "2008-05",
       "endDate": "2021-04",
-      "summary": "Led enterprise digital strategy, standards, governance, accessibility, budget, and organization-wide technology adoption across 375+ web properties serving 25,000+ students and 5,000 faculty.",
+      "summary": "Led enterprise digital strategy, standards, governance, accessibility, budget, and organization-wide technology adoption across 340 websites (consolidated to 216) serving 25,000+ students and 5,000 faculty.",
       "highlights": [
         "Rebuilt the entire web ecosystem into an enterprise Drupal multisite empowering non-technical content editors (earlier phases with ImageX; final Drupal 7-to-8 rebuild with Promet Source on Acquia). Publicly documented on Drupal.org with Kristin credited as PSU project lead: 340 multisites/40,000+ pages consolidated to 216; 300 authors built 200+ sites in under 3 months; 500 content editors. Released open-source; presented at Drupal business gatherings.",
         "Drove 90.8M page views / 60.2M unique in a year; cut page load from 20+ seconds to under 1 second.",
@@ -86,7 +86,7 @@
       "position": "Technical Webmaster/Architect, nike.com → Director, Consumer Direct Digital IT",
       "startDate": "1997-03",
       "endDate": "2004-12",
-      "summary": "Hired as Nike's first webmaster; sole technical architect on the founding team that launched nike.com; later led the global rollout of NIKEiD.",
+      "summary": "Hired as Nike's first webmaster and technical architect of nike.com; on the core team of twelve that launched Nike's first direct-to-consumer e-commerce; later led the global rollout of NIKEiD.",
       "highlights": [
         "Built nike.com from the ground up and stood up Nike's first complete e-commerce infrastructure (logistics, call center, CRM, payments, returns, content management) in under 8 weeks.",
         "Architected for 99.9%+ uptime through massive traffic spikes; selected the (pre-IPO Akamai) CDN still in use across the nike.com ecosystem decades later.",
@@ -141,7 +141,7 @@
     }
   ],
   "certificates": [
-    { "name": "Certified Scrum Product Owner (CSPO)", "issuer": "Scrum Alliance" },
+    { "name": "Certified Scrum Product Owner (CSPO), earned, now expired", "issuer": "Scrum Alliance" },
     { "name": "PMI-ACP (Agile Certified Practitioner), in progress", "issuer": "Project Management Institute" },
     { "name": "Prompt Engineering: How to Talk to the AIs", "issuer": "LinkedIn Learning" },
     { "name": "No-Code AI: Building Your First Model", "issuer": "LinkedIn Learning" },
@@ -150,14 +150,14 @@
   ],
   "skills": [
     { "name": "AI & Automation", "keywords": ["AI Enablement & Adoption", "Workflow Automation", "Prompt Engineering", "No-Code AI", "Applied ML (Colab)", "AI tagging pipelines"] },
-    { "name": "Leadership & Change", "keywords": ["Change Management", "Digital Transformation", "Train-the-Trainer / Champion Networks", "Program & Product Management", "Agile / Scrum (CSPO)", "Executive Stakeholder Leadership"] },
+    { "name": "Leadership & Change", "keywords": ["Change Management", "Digital Transformation", "Train-the-Trainer / Champion Networks", "Program & Product Management", "Agile / Scrum", "Executive Stakeholder Leadership"] },
     { "name": "Digital & Web", "keywords": ["Web Content Management at Scale (Drupal, WordPress)", "Accessibility (WCAG 2.2 / Section 508)", "SEO & Information Architecture", "Technical Architecture", "QA Strategy & Test Automation"] },
     { "name": "Operations", "keywords": ["E-commerce Operations", "Vendor Negotiation & Budget Ownership", "Analytics (GA, SQL/JQL)", "P&L Management"] }
   ],
   "projects": [
-    { "name": "nike.com launch & first e-commerce platform", "description": "Sole technical architect; built the site and Nike's first e-commerce infrastructure in under 8 weeks (1997).", "keywords": ["e-commerce", "architecture", "CDN"] },
+    { "name": "nike.com launch & first e-commerce platform", "description": "First webmaster and technical architect (from 1997); on the core team of twelve that stood up Nike's first e-commerce infrastructure in under 8 weeks (first sale February 1999).", "keywords": ["e-commerce", "architecture", "CDN"] },
     { "name": "NIKEiD global rollout", "description": "Led the global direct-to-consumer customization platform rollout (Nike Maxim award).", "keywords": ["DTC", "global rollout"] },
-    { "name": "PSU enterprise web rebuild", "description": "Ground-up rebuild of a 375+ site Drupal multisite; $1M+ saved; 1,500+ users/yr trained.", "keywords": ["digital transformation", "accessibility", "adoption"] },
+    { "name": "PSU enterprise web rebuild", "description": "Consolidated 340 Drupal sites and 40,000+ pages into a governed platform of 216; $1M+ saved; 1,500+ users/yr trained.", "keywords": ["digital transformation", "accessibility", "adoption"] },
     { "name": "AI & I, product-content automation", "description": "AI image tagging in a Notion, Airtable and custom-app workflow that classifies and routes SKU-keyed product photos automatically (2025).", "keywords": ["AI automation", "workflow"] },
     { "name": "Goodwill Hunting, DTC resale e-commerce", "description": "End-to-end DTC resale operation: sourcing, taxonomy, multi-channel listing, Zoho accounting (2026).", "keywords": ["e-commerce", "operations"] }
   ],
@@ -169,7 +169,7 @@
   "meta": {
     "canonical": "https://kristinboden.com/resume.json",
     "version": "2026.12",
-    "lastModified": "2026-12-17",
+    "lastModified": "2026-12-28",
     "note": "Machine-readable career dossier (JSON Resume schema). Companion files: /career.md (full corpus), /llms.txt (AI-agent index)."
   }
 }

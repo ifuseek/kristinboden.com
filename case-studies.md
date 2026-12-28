@@ -14,12 +14,12 @@
 
 ---
 
-## 2. Architecting nike.com & Nike's First E-commerce Platform (1997–1998)
-*Nike: first webmaster and sole technical architect, nike.com*
+## 2. Architecting nike.com & Nike's First E-commerce Platform (1997–1999)
+*Nike: first webmaster and technical architect, nike.com*
 
 **Situation.** Nike was a wholesale giant with no public website and no e-commerce capability, facing the unprecedented challenge of moving into direct-to-consumer sales with no internal playbook and an aggressive timeline.
 
-**Action.** As the sole technical resource on the founding team, built nike.com from the ground up and stood up Nike's **first complete e-commerce infrastructure** (logistics and fulfillment via a UPS partnership, call center, CRM, payments, and returns) in **under eight weeks**. Negotiated pricing with a then-pre-IPO Akamai for the content-delivery network, and authored the nike.com technical-specification package used by global brand agencies.
+**Action.** As first webmaster and technical architect on a core team of twelve, built nike.com from the ground up and stood up Nike's **first complete e-commerce infrastructure** (logistics and fulfillment via a UPS partnership, call center, CRM, payments, and returns) in **under eight weeks**. Negotiated pricing with a then-pre-IPO Akamai for the content-delivery network, and authored the nike.com technical-specification package used by global brand agencies.
 
 **Outcome.** Launched on schedule and architected for **99.9%+ uptime** through massive traffic spikes (World Cup, Olympics, Final Four). The CDN selection remains in use across the nike.com ecosystem decades later, and the platform became the foundation for NIKEiD. **Artifact:** the branded nike.com Technical Specification Suite (v1.0, 2002) she authored for Nike's global agencies, archived at https://kristinboden.com/nike-techspec.html
 
@@ -28,7 +28,7 @@
 ## 3. Enablement & Champion Network: Technology Adoption at Scale (2008–2021)
 *Portland State University, Director, Web Communications*  ·  **(the clearest analog to AI-enablement / adoption roles)**
 
-**Situation.** A famously decentralized university, 375+ web properties and thousands of non-technical content owners, needed to adopt new platforms, accessibility standards (WCAG / Section 508), and brand consistency. Central IT had no ability to police compliance; adoption had to be *earned* across teams no one directly managed.
+**Situation.** A famously decentralized university, 340 websites and thousands of non-technical content owners, needed to adopt new platforms, accessibility standards (WCAG / Section 508), and brand consistency. Central IT had no ability to police compliance; adoption had to be *earned* across teams no one directly managed.
 
 **Action.** Designed the enablement program and **directed a team of trainers** (alongside her own extensive hands-on training background). Built the train-the-trainer curriculum, materials, and ongoing support, and recruited, trained, and coached a network of **500+ embedded content-owner champions** to carry best practices and responsible tool use into their units. Layered in governance, communication, and continuous measurement-and-refinement.
 
